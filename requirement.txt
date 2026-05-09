@@ -1,0 +1,11 @@
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+bs4
+flask
+streamlit
+ipykernel
+memory_profiler
+Flask
